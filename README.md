@@ -1,3 +1,13 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Number-3&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Number-3 banner" />
+# MuseAi-Number-3
+> Muse Number 3 — three separate Muse sessions in one small Android app, each login in its own space. Unreleased scaffold.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+---
+
 # Muse Number 3
 
 <img width="1281" height="701" alt="Screenshot 2026-10-22 192025" src="https://github.com/user-attachments/assets/ae6deb7b-7387-4f06-8d14-4069601d4b2a" />
