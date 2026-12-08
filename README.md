@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Number-3&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Number-3 banner" />
 # MuseAi-Number-3
 > Muse Number 3 — three separate Muse sessions in one small Android app, each login in its own space. Unreleased scaffold.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -19,6 +18,14 @@
 **Status:** unreleased scaffold · **Version:** `0.1.0` · **Platform:** Android, `minSdk 26` · **Build:** GitHub Actions workflow included
 
 <img width="1285" height="699" alt="Screenshot 2026-10-23 153917" src="https://github.com/user-attachments/assets/f8f5e739-f7d7-4270-ba48-f730646e474b" />
+
+## Diagrams
+
+![Three slots, three logins, one small app](images/three-slots.png)
+
+![One browser, three accounts — before vs. after](images/isolation.png)
+
+![Build it — and what ships in v0.1.0](images/build-and-ship.png)
 
 ## Why this exists
 
