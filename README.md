@@ -1,5 +1,7 @@
 <div align="center">
 # MuseAi-Number-3
+
+![Number 3](assets/hero.svg)
 > Muse Number 3 — three separate Muse sessions in one small Android app, each login in its own space. Unreleased scaffold.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)

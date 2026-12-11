@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Number-3
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse Number 3 — three separate Muse sessions in one small Android app, each login in its own space. Unreleased scaffold."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Number-3"
+url: "https://museaibot.github.io/MuseAi-Number-3/"
+license: MIT
+keywords:
+  - number
+  - 3
+  - muse-ai
+  - museaibot
